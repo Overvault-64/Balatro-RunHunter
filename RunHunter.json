@@ -1,0 +1,16 @@
+{
+  "id": "RunHunter",
+  "name": "RunHunter",
+  "author": ["Overvault"],
+  "description": "Auto-rerolls new runs until startup conditions are satisfied (boss/tag/voucher and other immediately readable data).",
+  "prefix": "rh",
+  "main_file": "main.lua",
+  "priority": 0,
+  "badge_colour": "2E7D32",
+  "badge_text_colour": "FFFFFF",
+  "display_name": "RH",
+  "version": "1.0.0",
+  "dependencies": [
+    "Steamodded (>=1.*)"
+  ]
+}
